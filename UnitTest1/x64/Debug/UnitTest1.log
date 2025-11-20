@@ -1,0 +1,10 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+     Создается библиотека D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 10\Lab_10_03\x64\Debug\UnitTest1.lib и объект D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 10\Lab_10_03\x64\Debug\UnitTest1.exp
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl InputPrices(struct Price *,int)" (?InputPrices@@YAXPEAUPrice@@H@Z) в функции main.
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl PrintPrices(struct Price const *,int)" (?PrintPrices@@YAXPEBUPrice@@H@Z) в функции main.
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "void __cdecl SortPricesByShop(struct Price *,int)" (?SortPricesByShop@@YAXPEAUPrice@@H@Z) в функции "public: void __cdecl UnitTest1::UnitTest1::TestMethod1(void)" (?TestMethod1@UnitTest1@1@QEAAXXZ).
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "int __cdecl FindProductByName(struct Price const *,int,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?FindProductByName@@YAHPEBUPrice@@HAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z) в функции "public: void __cdecl UnitTest1::UnitTest1::TestMethod1(void)" (?TestMethod1@UnitTest1@1@QEAAXXZ).
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "bool __cdecl LoadPricesFromFile(struct Price * &,int &,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?LoadPricesFromFile@@YA_NAEAPEAUPrice@@AEAHAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z) в функции main.
+UnitTest1.obj : error LNK2019: ссылка на неразрешенный внешний символ "bool __cdecl SavePricesToFile(struct Price const *,int,class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?SavePricesToFile@@YA_NPEBUPrice@@HAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z) в функции main.
+D:\Лабораторні роботи\Алгоритмізація та програмування\ЛР 10\Lab_10_03\x64\Debug\UnitTest1.dll : fatal error LNK1120: неразрешенных внешних элементов: 6
